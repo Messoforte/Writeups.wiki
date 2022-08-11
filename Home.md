@@ -1,5 +1,1 @@
-List of completed box Writeups:
-Tryhackme - 
-
-
-Hack the Box - 
+Techniques learned from box cracking in tryhackme and hack the box
