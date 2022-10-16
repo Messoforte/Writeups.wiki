@@ -154,6 +154,14 @@ SO by copying it to our home directory, editing that command to a reverse shell 
 
 Just remember to set up your listener at whatever port you decided to edit into your file. I use 1123
 
-Tragically I couldn't get screenshots of most of this process as the third issue I have with this box is that every minute or so this folder is wiped and replaced with fresh files via a cronjob which just seems to be an intentional attempt at being annoying. What system administrator would do that if they didn't know this vulnerability existed?
+![image](https://user-images.githubusercontent.com/22461604/196050264-6716f0c5-b04b-40aa-b15b-1614219fde84.png)
+
+
+![image](https://user-images.githubusercontent.com/22461604/196050273-9f0f8433-d43b-45d2-8612-28e759e3592d.png)
+
+
+The third issue I have with this box is that every minute or so this folder is wiped and replaced with fresh files via a cronjob which just seems to be an intentional attempt at being annoying. What system administrator would do that if they didn't know this vulnerability existed?
 
 Regardless using this trick I was able to get root. I like that this box made you use all different kinds of enumeration to reach the eventual solution, I disliked the guesswork and deliberate attempts to sabotage you. All in all I give it a 2/5. 
+
+![image](https://user-images.githubusercontent.com/22461604/196050283-4912ebf0-d444-4f5a-a8a3-ac7d53227c66.png)
