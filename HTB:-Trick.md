@@ -120,7 +120,6 @@ edited the permissions (chmod 600) and we were off to the races with a shell.
 
 ![image](https://user-images.githubusercontent.com/22461604/196048457-06862e04-9e19-4324-8397-699243e6a623.png)
 
-![image](https://user-images.githubusercontent.com/22461604/196048472-1fb70444-a9b0-4b45-b54d-185f2d0f8843.png)
 
 
 
