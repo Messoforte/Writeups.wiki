@@ -68,4 +68,24 @@ Usually they don't produce immediate direct results but the potential to extract
 
 But then again, sometimes the results are fairly obvious. However, maybe the ease at which I gained access should have been some kind of indicator to me that this was a red herring, because after much exploration including checking for RFI and any sort of file upload I came up with nothing, other than a username and password for the account I was already logged into (that did not work with ssh either). A rabbit hole, this box is starting to rub me the wrong way. 
 
+![image](https://user-images.githubusercontent.com/22461604/196047692-1afeb262-1479-4768-964b-d75282690f41.png)
 
+
+Regardless when you obtain credentials make sure you keep them safe and to let your client know of the possible data leak. 
+
+So back to square one. It took a lot of time and research to figure out the actual method by which I was supposed to gain access. I spent almost a day trying to scan and extract information from SMTP (if at first you don't try with this service, it may be better to jut move on). And this is where the second piece of guesswork comes in that I very much disliked. 
+
+It eventually occured to me if one subdomain exists, that there might be others that the zone transfer didn't release to me. 
+
+![image](https://user-images.githubusercontent.com/22461604/196047829-cd54b65c-131c-4faa-941d-85cd2cde7876.png)
+
+So I tried fuzzing (see brute forcing) both the "preprod" and "payroll" parts of the url. It was kind of a hail merry but it actually turned up results. 
+
+![image](https://user-images.githubusercontent.com/22461604/196047919-be52f402-48e5-4415-a7e7-2feb2b6a88cf.png)
+
+Here's the verbiage I used with wfuzz. As a side note this is an excellent, powerful, flexible tool that I highly recommend. Using it i tried a whole list of possible subdomains that i downloaded courtesy of seclists here on githib. Using these parameters (and a loooong list of possible subdomains) a tester can test hundreds of subdomains for a response until finally we get a return. 
+
+ 
+![image](https://user-images.githubusercontent.com/22461604/196048009-e47cdc43-894f-4255-befc-03e6d4c729f1.png)
+
+another page. 
