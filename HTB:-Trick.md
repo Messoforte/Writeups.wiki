@@ -79,7 +79,7 @@ It eventually occured to me if one subdomain exists, that there might be others 
 
 ![image](https://user-images.githubusercontent.com/22461604/196047829-cd54b65c-131c-4faa-941d-85cd2cde7876.png)
 
-So I tried fuzzing (see brute forcing) both the "preprod" and "payroll" parts of the url. It was kind of a hail merry but it actually turned up results. 
+So I tried fuzzing (see brute forcing) both the "preprod" and "payroll" parts of the url. It was kind of a hail mary but it actually turned up results. 
 
 ![image](https://user-images.githubusercontent.com/22461604/196047919-be52f402-48e5-4415-a7e7-2feb2b6a88cf.png)
 
