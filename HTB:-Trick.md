@@ -38,4 +38,20 @@ Regardless using trick.htb as the domain returned all the results that we needed
 
 ![image](https://user-images.githubusercontent.com/22461604/196046891-10ff0c6a-b2e5-4385-854e-0658e98e7c4d.png)
 
-root.trick.htb seems promising but it returns the same web=page that the default domain offers (which we'll see in a moment). However preprod-payroll is a subdomain that we were unaware of.  
+root.trick.htb seems promising but it returns the same web page that the default domain offers (which we'll see in a moment). However preprod-payroll is a subdomain that we were unaware of.  
+
+So, let's take a look at the webpages in question. 
+
+![image](https://user-images.githubusercontent.com/22461604/196047041-9f70fa3a-0ed0-4376-8f1a-45217425a0a0.png)
+
+Clearly a website under construction, I spent quite a bit of time enumerating this page before moving onto our other subdomain. 
+
+![image](https://user-images.githubusercontent.com/22461604/196047092-ddafd3d1-7843-4f79-9bac-9ede66471387.png)
+
+Several gobuster scans revealed no accessible content of interest. Additionally inspecting the source code revealed some information about the themes and tools it was using, however after a fair amount of research time none of them seemed to be vulnerable either
+
+![image](https://user-images.githubusercontent.com/22461604/196047161-ab06d47d-10fc-4693-bc96-20a87608a6e2.png)
+
+Finally the email prompt doesn't actually work, so no chance of it exfiltrating back end server information, nore is it vulnerable to any injection type attacks. All in all the main page seems to be a dead end. So we move on. 
+
+
