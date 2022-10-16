@@ -83,7 +83,7 @@ So I tried fuzzing (see brute forcing) both the "preprod" and "payroll" parts of
 
 ![image](https://user-images.githubusercontent.com/22461604/196047919-be52f402-48e5-4415-a7e7-2feb2b6a88cf.png)
 
-Here's the verbiage I used with wfuzz. As a side note this is an excellent, powerful, flexible tool that I highly recommend. Using it i tried a whole list of possible subdomains that i downloaded courtesy of seclists here on githib. Using these parameters (and a loooong list of possible subdomains) a tester can test hundreds of subdomains for a response until finally we get a return. 
+Here's the verbiage I used with wfuzz. As a side note this is an excellent, powerful, flexible tool that I highly recommend. Using it I tried a whole list of possible subdomains that I downloaded courtesy of seclists here on githib. Using these parameters (and a loooong list of possible subdomains) a tester can test hundreds of subdomains for a response until finally we get a return. 
 
  
 ![image](https://user-images.githubusercontent.com/22461604/196048009-e47cdc43-894f-4255-befc-03e6d4c729f1.png)
@@ -156,4 +156,4 @@ Just remember to set up your listener at whatever port you decided to edit into 
 
 Tragically I couldn't get screenshots of most of this process as the third issue I have with this box is that every minute or so this folder is wiped and replaced with fresh files via a cronjob which just seems to be an intentional attempt at being annoying. What system administrator would do that if they didn't know this vulnerability existed?
 
-Regardless using this trick I was able to get root. I like that this box made you use all different kinds of enumeration to reach the eventual solution, i disliked the guesswork and deliberate attempts to sabotage you. All in all i give it a 2/5. 
+Regardless using this trick I was able to get root. I like that this box made you use all different kinds of enumeration to reach the eventual solution, I disliked the guesswork and deliberate attempts to sabotage you. All in all I give it a 2/5. 
