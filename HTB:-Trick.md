@@ -21,3 +21,21 @@ Finally we have our web server
 ![image](https://user-images.githubusercontent.com/22461604/196046367-7456c144-ac97-435a-9fab-27a4622a604e.png)
 
 The nginx version number is not immediately vulnerable to any known exploits, however a web server often has far more to offer than just the services running on it. 
+
+I don't often get the chance to test DNS servers so that's where I started. I'd heard about the potential dangers of zone transfers and after maybe 40 minutes of research and trial/error I'd produced valuable results. 
+
+Using dig, a tool available with kali linux, we can attempt a zone transfer. First I tried with no domain specified. 
+
+![image](https://user-images.githubusercontent.com/22461604/196046529-4a6b52ac-cb52-4353-8728-7ddcc4b4448a.png)
+
+The zone transfer is possible but without a domain it produces no subdomain results. On a whim I tried trick.htb, and this is my first criticism of this box. While a case could be made for me knowing the boxes domain name in a real engagement this feels a little too close to guesswork for my tastes. Regardless in a real life situation one could enumerate domains and subdomains with nslookup, or OSINT tools such as google dorking or Sublist3r. For a more in depth tutorial heavy on OSINT methods of subdomain information check out tryhackme's course on subdomain enumeration.
+
+https://tryhackme.com/room/subdomainenumeration
+
+One of the methods described within, domain fuzzing, will turn out to be instrumental later. 
+
+Regardless using trick.htb as the domain returned all the results that we needed for now. 
+
+![image](https://user-images.githubusercontent.com/22461604/196046891-10ff0c6a-b2e5-4385-854e-0658e98e7c4d.png)
+
+root.trick.htb seems promising but it returns the same web=page that the default domain offers (which we'll see in a moment). However preprod-payroll is a subdomain that we were unaware of.  
