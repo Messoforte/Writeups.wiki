@@ -89,3 +89,42 @@ Here's the verbiage I used with wfuzz. As a side note this is an excellent, powe
 ![image](https://user-images.githubusercontent.com/22461604/196048009-e47cdc43-894f-4255-befc-03e6d4c729f1.png)
 
 another page. 
+
+![image](https://user-images.githubusercontent.com/22461604/196048089-f4a1c97f-330b-4fe4-9297-9ff1e802ad97.png)
+
+And so we re-enumerate. Are there other sub pages, code vulnerabilities, version based wrapper vulnerabilities, injections etc. 
+
+![image](https://user-images.githubusercontent.com/22461604/196048144-a21e142b-d1c2-44ce-a456-fce7e95bc5b5.png)
+
+This is a huge red flag. It seems like this page is pulling files directly from the computer with no sanitization or securities. And sure enough after editing the URL like this
+
+![image](https://user-images.githubusercontent.com/22461604/196048194-3d9aa613-6f55-4ed7-aa74-e57438f80b51.png)
+
+we where able to get a return
+
+![image](https://user-images.githubusercontent.com/22461604/196048209-19390b41-026f-4ac8-b695-7e8fbe42f8c0.png)
+
+(Side note i'm still unsure as to why sometimes for LFI you need to use four .... periods. I get the backslashes)
+
+So we can get any file on the victim computer. What text based file might be most valuable to us to get a shell? How about the users ssh private key?(in actuality it took me several minutes to think of this.)
+
+![image](https://user-images.githubusercontent.com/22461604/196048413-37093e93-fdb1-4e97-9f2b-d471ad55e8e7.png)
+
+![image](https://user-images.githubusercontent.com/22461604/196048421-200e2103-9daa-496d-a353-b378dae4c78d.png)
+
+And that's bingo. I downloaded it with wget like so. 
+
+![image](https://user-images.githubusercontent.com/22461604/196048441-96895df9-1d69-421a-bf29-82209fc488aa.png)
+
+edited the permissions (chmod 600) and we were off to the races with a shell.
+
+![image](https://user-images.githubusercontent.com/22461604/196048457-06862e04-9e19-4324-8397-699243e6a623.png)
+
+![image](https://user-images.githubusercontent.com/22461604/196048472-1fb70444-a9b0-4b45-b54d-185f2d0f8843.png)
+
+
+
+
+
+
+
