@@ -54,4 +54,18 @@ Several gobuster scans revealed no accessible content of interest. Additionally 
 
 Finally the email prompt doesn't actually work, so no chance of it exfiltrating back end server information, nore is it vulnerable to any injection type attacks. All in all the main page seems to be a dead end. So we move on. 
 
+![image](https://user-images.githubusercontent.com/22461604/196047273-389a2e7c-c464-4ba3-b400-f1ec0c0664f9.png)
+
+preprod-payroll.trick.htb is Immediately more interesting through a penetration tester's lens, though it may seem strange to get excited about a login page. 
+
+For me the very first thing I check on an under-construction login page like this one is for sql-type injection vulnerabilities. I also keep the debugger open in firefox to watch how the server responds to these types of queries. 
+
+![image](https://user-images.githubusercontent.com/22461604/196047467-bddd37de-8f22-4753-ba8c-57096e8e40eb.png)
+
+Usually they don't produce immediate direct results but the potential to extract unintended information through sql injection is high in a lot of modern web infrastructure. 
+
+![image](https://user-images.githubusercontent.com/22461604/196047488-8bc47de6-f68e-483a-bbd8-a9c835d4145a.png)
+
+But then again, sometimes the results are fairly obvious. However, maybe the ease at which I gained access should have been some kind of indicator to me that this was a red herring, because after much exploration including checking for RFI and any sort of file upload I came up with nothing, other than a username and password for the account I was already logged into (that did not work with ssh either). A rabbit hole, this box is starting to rub me the wrong way. 
+
 
